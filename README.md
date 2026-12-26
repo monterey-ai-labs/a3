@@ -18,6 +18,7 @@ Plain JavaScript and three.js. No build step.
 | `robot.json` | the shape and joints of Nori’s A3, simplified |
 | `parts.json` | every part with its price, shop and delivery dates |
 | `style.css` | how the page looks |
+| `tools/a3film/`, `tools/a3call/` | the Blender scripts behind the two films in the post. The stock footage and the rigged robot aren’t included |
 
 ## Licence: not for commercial use
 
