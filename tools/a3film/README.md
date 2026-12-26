@@ -9,7 +9,7 @@ This is a simulated product demonstration. A3, the can, the projector and the re
 
 ## Rebuilding
 
-Run from the root of this repo with Blender 5.3 on Apple Silicon, FFmpeg and Python with NumPy, SciPy, OpenCV and Requests. The rigged robot and the footage aren’t in this repo. Place the rigged GLB in `.local/a3film/open-a3.glb` and the licensed footage under `.local/a3film/bg/` as `4537.mp4` (1280 × 720) and `1127.mp4`.
+Run from the root of this repo with Blender 5.3 on Apple Silicon, FFmpeg and Python with NumPy, SciPy, OpenCV and Requests. Copy the rigged robot from `tools/a3film/open-a3.glb` to `.local/a3film/open-a3.glb`. The stock footage isn’t in this repo: download it from the links above and place it under `.local/a3film/bg/` as `4537.mp4` (1280 × 720) and `1127.mp4`.
 
 ```sh
 (

@@ -13,7 +13,7 @@ The video runs for 9.375 seconds at 24 frames per second. A3 rolls alongside the
 
 ## Rebuild
 
-Run from the root of this repo on Apple Silicon with Blender 5.3, Swift, FFmpeg with libx264, Python 3.12 and uv. Reuse the home film’s private `.local/a3film/open-a3.glb`, `room.hdr` and `obj/` files. Download the two 1920 × 1080 Mixkit clips linked above as `.local/a3call/bg/4855.mp4` and `.local/a3call/bg/10457.mp4`.
+Run from the root of this repo on Apple Silicon with Blender 5.3, Swift, FFmpeg with libx264, Python 3.12 and uv. Set up the home film first: this one reuses its `.local/a3film/open-a3.glb`, `room.hdr` and `obj/` files. Download the two 1920 × 1080 Mixkit clips linked above as `.local/a3call/bg/4855.mp4` and `.local/a3call/bg/10457.mp4`.
 
 ```sh
 (
