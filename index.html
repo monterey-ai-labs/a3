@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Our A3 build in 3D</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <script>
+      if (location.hash === '#preview') document.body.className = 'preview'
+    </script>
+    <header>
+      <h1>Our A3 build, in 3D</h1>
+      <p class="sub">
+        A design study built on Nori Robotics’ A3. The base estimate excludes the new bodywork and
+        projector. Drag to turn or click a part to inspect it.
+      </p>
+      <div class="stats" id="stats"></div>
+    </header>
+    <main>
+      <div class="grid">
+        <div class="viewer" id="viewer">
+          <div id="loading">Loading the model…</div>
+          <div class="ov">
+            <button data-view="front">Front</button><button data-view="side">Side</button
+            ><button data-view="back">Back</button><button data-view="three">3/4</button>
+          </div>
+          <div class="ov bl">
+            <span class="hint">Drag to turn · scroll or pinch to zoom · right-drag to pan</span>
+          </div>
+          <div class="ov br"><button id="person">Show a 170 cm person</button></div>
+        </div>
+        <div class="side">
+          <div class="card">
+            <h2>Move it</h2>
+            <div class="poses" id="poses"></div>
+            <div class="lift">
+              <span style="font-size: 13px">Lift</span
+              ><input id="lift" type="range" min="0" max="700" step="5" value="0" /><output
+                id="liftOut"
+              ></output>
+            </div>
+            <div class="toggles"><button id="xray">See inside</button></div>
+          </div>
+          <div class="card" id="sel">
+            <h3>Click a part</h3>
+            <p style="color: var(--mut)">Or click a row in the parts list below.</p>
+          </div>
+          <div class="card">
+            <h2>What still looks different</h2>
+            <ul class="diff">
+              <li>
+                <b>Lift column:</b> when raised, its black lower section is about 6 cm taller, and the rails
+                are drawer slides rather than a steel mast.
+              </li>
+              <li>
+                <b>Hidden:</b> the slides poke 6 cm out under the base (2.5 cm above the floor) and tuck
+                into a pocket in the back of the head.
+              </li>
+              <li><b>Lidar:</b> smaller than the A3's, in the same spot.</li>
+              <li><b>Wheels:</b> same 15 cm size, likely a little narrower.</li>
+              <li><b>Emergency stop:</b> red mushroom button on the base.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <section class="parts">
+        <h2>Every part and when it arrives</h2>
+        <p class="sub" id="partsSub"></p>
+        <div style="overflow-x: auto"><table id="parts"></table></div>
+      </section>
+
+      <footer>
+        3D shape:
+        <a href="https://github.com/Nori-Robotics/nori_description" target="_blank" rel="noopener"
+          >Nori A3 robot description</a
+        >
+        by Nori Robotics, CC BY-NC-SA 4.0, simplified for this page. This viewer adapts the camera and
+        pricing display, under the same
+        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0 license</a>. That
+        license allows non-commercial use only: fine for a robot you build for yourselves, not for one you
+        sell. Nori's meshes are visual approximations, not printable parts, so the covers still have to be
+        modelled to this shape around our parts. Our parts inside ("See inside") are placed by size only,
+        not checked in CAD. Delivery dates assume ordering on, 17 December 2026, shipping to the mainland
+        US; Walmart dates were read from each product page on that date. Nothing has been built or tested.
+      </footer>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
